@@ -45,7 +45,7 @@
   .brand{display:flex;flex-direction:row;align-items:center;gap:12px;line-height:1.2}
   .brand-text{display:flex;flex-direction:column;gap:2px}
   .brand-text .ml{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:1.2px;white-space:nowrap}
-  .brand img.logo-img{height:40px;width:auto;aspect-ratio:723/160;object-fit:contain;display:block;flex:none}
+  .brand img.logo-img{height:40px;width:auto;aspect-ratio:360/80;object-fit:contain;display:block;flex:none}
   @media(max-width:820px){.brand img.logo-img{height:36px}.brand-text .ml{font-size:15px}}
   .brand .tag{font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:600;white-space:nowrap}
   .menu{display:flex;gap:10px;align-items:center;flex-wrap:nowrap}
@@ -139,7 +139,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="/" aria-label="Arodian Molis Indramayu — kembali ke beranda">
-      <img class="logo-img" src="/images/logo.png" alt="Logo Arodian" width="723" height="160">
+      <img class="logo-img" src="/images/logo-360.webp" alt="Logo Arodian" width="360" height="80">
       <div class="brand-text">
         <div class="ml">MOTOR LISTRIK</div>
         <div class="tag">DEALER INDRAMAYU &bull; ARODIAN.WEB.ID</div>
@@ -161,11 +161,11 @@
 
   <div class="phead">
     <div class="gallery">
-      <div class="main"><img src="/images/ad1600p-depan.webp" alt="Arodian AD1600P abu-abu dengan kabin tampak depan"></div>
+      <div class="main"><img src="/images/ad1600p-depan.webp" alt="Arodian AD1600P abu-abu dengan kabin tampak depan" fetchpriority="high" decoding="async" width="480" height="640"></div>
       <div class="thumbs">
-        <img src="/images/ad1600p-danau.webp" alt="Arodian AD1600P abu-abu dengan kabin tampak belakang di tepi danau">
-        <img src="/images/ad1600p-studio.webp" alt="Arodian AD1600P hijau tosca dengan kabin tampak depan samping">
-        <img src="/images/ad1600-kabin.webp" alt="Arodian AD1600P hijau tosca dengan kabin di atas truk pengiriman">
+        <img src="/images/ad1600p-danau.webp" alt="Arodian AD1600P abu-abu dengan kabin tampak belakang di tepi danau" loading="lazy" decoding="async" width="480" height="640">
+        <img src="/images/ad1600p-studio.webp" alt="Arodian AD1600P hijau tosca dengan kabin tampak depan samping" loading="lazy" decoding="async" width="447" height="447">
+        <img src="/images/ad1600-kabin.webp" alt="Arodian AD1600P hijau tosca dengan kabin di atas truk pengiriman" loading="lazy" decoding="async" width="415" height="739">
       </div>
     </div>
     <div>
@@ -269,10 +269,10 @@
   <section class="blk">
     <h2>Model Lainnya</h2>
     <div class="rel">
-      <a href="/ad1600"><img src="/images/ad1600-showroom.webp" alt="Arodian AD1600"><div class="rn">AD1600</div><div class="rk">Bak Terbuka • 1.500W • Muatan 800 kg</div></a>
-      <a href="/ad1800"><img src="/images/ad1800-display.webp" alt="Arodian AD1800"><div class="rn">AD1800</div><div class="rk">Bak Terbuka • 1.800W • Muatan 1 Ton</div></a>
-      <a href="/ad1800p"><img src="/images/ad1800p-pameran.webp" alt="Arodian AD1800P"><div class="rn">AD1800P</div><div class="rk">Berkabin • 1.800W • Muatan 1 Ton</div></a>
-      <a href="/custom-box"><img src="/images/custombox-cafe.webp" alt="Arodian Custom Box"><div class="rn">Custom Box</div><div class="rk">Box Tertutup • Sesuai Pesanan</div></a>
+      <a href="/ad1600"><img src="/images/ad1600-showroom.webp" alt="Arodian AD1600" loading="lazy" decoding="async" width="2048" height="1434"><div class="rn">AD1600</div><div class="rk">Bak Terbuka • 1.500W • Muatan 800 kg</div></a>
+      <a href="/ad1800"><img src="/images/ad1800-display.webp" alt="Arodian AD1800" loading="lazy" decoding="async" width="480" height="396"><div class="rn">AD1800</div><div class="rk">Bak Terbuka • 1.800W • Muatan 1 Ton</div></a>
+      <a href="/ad1800p"><img src="/images/ad1800p-pameran.webp" alt="Arodian AD1800P" loading="lazy" decoding="async" width="554" height="554"><div class="rn">AD1800P</div><div class="rk">Berkabin • 1.800W • Muatan 1 Ton</div></a>
+      <a href="/custom-box"><img src="/images/custombox-cafe.webp" alt="Arodian Custom Box" loading="lazy" decoding="async" width="1280" height="1098"><div class="rn">Custom Box</div><div class="rk">Box Tertutup • Sesuai Pesanan</div></a>
     </div>
   </section>
 

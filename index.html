@@ -12,6 +12,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 <link rel="canonical" href="https://www.arodian.web.id/">
+<link rel="preload" as="image" imagesrcset="images/hero-baru-tajam-800.webp 800w, images/hero-baru-tajam-1200.webp 1200w, images/hero-baru-tajam.webp 1560w" imagesizes="(max-width: 1140px) 100vw, 1140px" fetchpriority="high">
 <meta name="geo.region" content="ID-JB">
 <meta name="geo.placename" content="Indramayu, Jawa Barat, Indonesia">
 <meta property="og:type" content="website">
@@ -70,7 +71,7 @@
   .brand{display:flex;flex-direction:row;align-items:center;gap:12px;line-height:1.2}
   .brand-text{display:flex;flex-direction:column;gap:2px}
   .brand-text .ml{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:1.2px;white-space:nowrap}
-  .brand img.logo-img{height:40px;width:auto;aspect-ratio:723/160;object-fit:contain;display:block;flex:none}
+  .brand img.logo-img{height:40px;width:auto;aspect-ratio:360/80;object-fit:contain;display:block;flex:none}
   @media(max-width:820px){.brand img.logo-img{height:36px}.brand-text .ml{font-size:15px}}
   .brand .logo{font-size:22px;font-weight:800;letter-spacing:.5px;color:var(--blue);white-space:nowrap}
   .brand .logo span{color:var(--navy)}
@@ -283,7 +284,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="/" aria-label="Arodian Molis Indramayu — kembali ke beranda">
-      <img class="logo-img" src="images/logo.png" alt="Logo Arodian" width="723" height="160">
+      <img class="logo-img" src="images/logo-360.webp" alt="Logo Arodian" width="360" height="80">
       <div class="brand-text">
         <div class="ml">MOTOR LISTRIK</div>
         <div class="tag">DEALER INDRAMAYU &bull; ARODIAN.WEB.ID</div>
@@ -312,7 +313,7 @@
         <a class="btn btn-ghost" style="background:transparent;color:#fff;border-color:#fff" href="#kontak">Alamat &amp; Kontak Toko</a>
       </div>
     </div>
-    <img src="images/hero-baru-tajam.jpg" alt="Jajaran motor listrik roda tiga Arodian: Custom Box, AD1800, AD1800P, AD1600P dan AD1600 — Arodian Molis Indramayu">
+    <img src="images/hero-baru-tajam.jpg" srcset="images/hero-baru-tajam-800.webp 800w, images/hero-baru-tajam-1200.webp 1200w, images/hero-baru-tajam.webp 1560w" sizes="(max-width: 1140px) 100vw, 1140px" width="1560" height="874" fetchpriority="high" decoding="async" alt="Jajaran motor listrik roda tiga Arodian: Custom Box, AD1800, AD1800P, AD1600P dan AD1600 — Arodian Molis Indramayu">
   </div>
 </div>
 
@@ -333,31 +334,31 @@
     <div class="pgrid">
 
       <a class="pcard" href="/ad1600">
-        <img src="images/ad1600-principal.webp" alt="Arodian AD 1600 motor listrik roda tiga bak terbuka">
+        <img src="images/ad1600-principal.webp" alt="Arodian AD 1600 motor listrik roda tiga bak terbuka" loading="lazy" decoding="async" width="766" height="574">
         <span class="pname">AD 1600</span>
         <span class="pdet">Lihat Detail &rarr;</span>
       </a>
 
       <a class="pcard" href="/ad1800">
-        <img src="images/ad1800-principal.webp" alt="Arodian AD 1800 motor listrik roda tiga bak terbuka">
+        <img src="images/ad1800-principal.webp" alt="Arodian AD 1800 motor listrik roda tiga bak terbuka" loading="lazy" decoding="async" width="1100" height="1100">
         <span class="pname">AD 1800</span>
         <span class="pdet">Lihat Detail &rarr;</span>
       </a>
 
       <a class="pcard" href="/ad1600p">
-        <img src="images/ad1600p-principal.webp" alt="Arodian AD1600P motor listrik roda tiga berkabin">
+        <img src="images/ad1600p-principal.webp" alt="Arodian AD1600P motor listrik roda tiga berkabin" loading="lazy" decoding="async" width="1100" height="1100">
         <span class="pname">AD1600P</span>
         <span class="pdet">Lihat Detail &rarr;</span>
       </a>
 
       <a class="pcard" href="/ad1800p">
-        <img src="images/ad1800p-principal.webp" alt="Arodian AD1800P motor listrik roda tiga berkabin">
+        <img src="images/ad1800p-principal.webp" alt="Arodian AD1800P motor listrik roda tiga berkabin" loading="lazy" decoding="async" width="1100" height="1100">
         <span class="pname">AD1800P</span>
         <span class="pdet">Lihat Detail &rarr;</span>
       </a>
 
       <a class="pcard" href="/custom-box">
-        <img src="images/custom-box.webp" alt="Arodian Custom Box motor listrik roda tiga box tertutup">
+        <img src="images/custom-box.webp" alt="Arodian Custom Box motor listrik roda tiga box tertutup" loading="lazy" decoding="async" width="1000" height="1000">
         <span class="pname">Custom Box</span>
         <span class="pdet">Lihat Detail &rarr;</span>
       </a>
@@ -375,7 +376,7 @@
       <p style="margin:16px 0 24px;color:var(--muted)">Custom Box adalah salah satu produk resmi Arodian (lihat juga katalog di arodian.com). Detail dan ketersediaannya silakan konsultasikan lewat WhatsApp.</p>
       <a class="btn btn-blue" href="https://wa.me/6281919777398?text=Halo%20Arodian%20Molis%20Indramayu%2C%20saya%20ingin%20konsultasi%20tentang%20Custom%20Box%20untuk%20AD1600P%2FAD1800P." target="_blank" rel="noopener">Konsultasi Custom Box</a>
     </div>
-    <img src="images/custom-box.webp" alt="Arodian Custom Box — motor listrik roda tiga berkabin dengan box tertutup" style="background:#fff">
+    <img src="images/custom-box.webp" alt="Arodian Custom Box — motor listrik roda tiga berkabin dengan box tertutup" style="background:#fff" loading="lazy" decoding="async" width="1000" height="1000">
   </div>
 </section>
 
